@@ -1,5 +1,5 @@
-## Тема: Інтеграційне тестування
-
+[![CI - Tests & Lint](https://github.com/vbutsyk2024-sketch/kn310-testing/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/vbutsyk2024-sketch/kn310-testing/actions/workflows/python-app.yml)
+ ## Тема: Інтеграційне тестування
 ## Мета роботи: Протестувати Flask-застосунок (`app.py`) у сценарії взаємодії HTTP-маршрутів, SQLite та експорту завдань у JSON-файл з використанням тимчасових ресурсів (`tmp_path`) без моків бази чи файлової системи.
 
 *Студент:* *Буцик Вадим*, група *КН-310*, *Дата:* *29.12.2026*
@@ -34,4 +34,4 @@
 - Мету роботи досягнуто, на всі контрольні питання надано відповіді.
 - Основні складності були пов'язані з налаштуванням оточення у Windows/PowerShell (`py` не знайдено, заглушка `python`, блокування `Activate.ps1`, відсутність `pip` у `.venv`).
 
-![Результат pytest](pictures/pytest.png)
+![Результат pytest](pytest.png.png)
